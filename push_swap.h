@@ -52,6 +52,12 @@ void            sb(t_ab *ab);
 void            ss(t_ab *ab);
 void            pa(t_ab *ab);
 void            pb(t_ab *ab);
+void            ra(t_ab *ab);
+void            rb(t_ab *ab);
+void            rr(t_ab *ab);
+void            rra(t_ab *ab);
+void            rrb(t_ab *ab);
+void            rrr(t_ab *ab);
 
 int             find_min(int* a, int size);
 int             ft_check_flags_bench(t_ab *a, int argc, char **argv);
