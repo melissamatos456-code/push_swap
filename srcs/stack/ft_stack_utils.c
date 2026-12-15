@@ -1,5 +1,5 @@
 #include "push_swap.h"
-
+//descobre se o stack esta ordenado maior para o menor
 int ft_stack_is_sorted(t_stack *stack)
 {
     while(stack && stack->next)
@@ -10,7 +10,7 @@ int ft_stack_is_sorted(t_stack *stack)
     }
     return(1);
 }
-
+//descobre o menor numero num stack
 int ft_stack_min(t_stack *stack)
 {
     int min;
@@ -26,6 +26,7 @@ int ft_stack_min(t_stack *stack)
     }
     return(min);
 }
+//descobre o maior numero num stack
 int ft_stack_max(t_stack *stack)
 {
     int max;

@@ -3,6 +3,9 @@
 
 int	main(int argc, char **argv)
 {
+	t_ab ab;
+
+	ft_stack_init(&ab);
 	(void)argc;
 	(void)argv;
 	if (ft_check_flags_bench(NULL, argc, argv) == -1)
