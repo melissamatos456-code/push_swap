@@ -20,3 +20,11 @@ void sb(t_ab *ab)
     ab->b->next->content = temp;
     ab->srcs[1]++;
 }
+void ss(t_ab *ab)
+{
+    if(!ab)
+        return ;
+    sa(ab);
+    sb(ab);
+    ab->srcs[2]++;
+}

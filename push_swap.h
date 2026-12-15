@@ -49,6 +49,9 @@ void            ft_parse_clean(char **args, t_ab *ab);
 //função de operação
 void            sa(t_ab *ab);
 void            sb(t_ab *ab);
+void            ss(t_ab *ab);
+void            pa(t_ab *ab);
+void            pb(t_ab *ab);
 
 int             find_min(int* a, int size);
 int             ft_check_flags_bench(t_ab *a, int argc, char **argv);
