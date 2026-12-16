@@ -11,7 +11,8 @@ INCLUDES	= -I. -I$(LIBFT_DIR)
 SRCS		= $(STACK_SRCS) \
 			  $(OPS_SRCS) \
 			  $(PARSING_SRCS) \
-			  $(CORE_SRCS)
+			  $(CORE_SRCS) \
+			  $(SMALL_SORT_SRCS)
 
 STACK_SRCS	= srcs/stack/ft_stack_new.c \
 			  srcs/stack/ft_stack_add_back.c \
@@ -34,11 +35,11 @@ PARSING_SRCS	= srcs/parsing/ft_error.c \
 				  srcs/parsing/parse_utils.c \
 				  srcs/parsing/perse_check.c
 
+SMALL_SORT_SRCS	= srcs/small_sort/sort_two.c \
+				  srcs/small_sort/sort_three.c \
+				  srcs/small_sort/sort_five.c
+
 CORE_SRCS	= srcs/disorder.c \
-			  srcs/e_medium.c \
-			  srcs/e_simple.c \
-			  srcs/find_min.c \
-			  srcs/ft_check_flags.c \
 			  srcs/index.c
 
 OBJS		= $(SRCS:.c=.o)

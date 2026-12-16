@@ -62,6 +62,9 @@ void            rrr(t_ab *ab);
 void	        ft_stack_index(t_stack *stack);
 //desordem
 double	        ft_stack_disorder(t_stack *stack);
+//Small sorts
+void	        ft_sort_two(t_ab *ab);
+void	        ft_sort_three(t_ab *ab);
 
 int             find_min(int* a, int size);
 int             ft_check_flags_bench(t_ab *a, int argc, char **argv);
