@@ -1,4 +1,5 @@
 
+
 #include "push_swap.h"
 #include <stdio.h>
 
@@ -23,54 +24,95 @@ static void	print_stacks(t_ab *ab)
 	printf("\n\n");
 }
 
-int	main(void)
+static void	check_counter(t_ab *ab, int index, long expected)
+{
+	printf("srcs[%d]: %s (actual: %ld, expected: %ld)\n",
+		index, ab->srcs[index] == expected ? "OK" : "ERROR",
+		ab->srcs[index], expected);
+}
+
+static void	test_counters(void)
 {
 	t_ab	ab;
+	int		i;
 
 	ft_stack_init(&ab);
 	ft_stack_add_back(&ab.a, ft_stack_new(3));
 	ft_stack_add_back(&ab.a, ft_stack_new(8));
-	ft_stack_add_back(&ab.a, ft_stack_new(5));
 	ft_stack_add_back(&ab.b, ft_stack_new(2));
 	ft_stack_add_back(&ab.b, ft_stack_new(6));
-	ft_stack_add_back(&ab.b, ft_stack_new(9));
-	printf("Estado inicial:\n");
-	print_stacks(&ab);
-	printf("SA:\n");
 	sa(&ab);
-	print_stacks(&ab);
-	printf("SB:\n");
 	sb(&ab);
-	print_stacks(&ab);
-	printf("SS:\n");
 	ss(&ab);
-	print_stacks(&ab);
-	printf("RA:\n");
-	ra(&ab);
-	print_stacks(&ab);
-	printf("RB:\n");
-	rb(&ab);
-	print_stacks(&ab);
-	printf("RR:\n");
-	rr(&ab);
-	print_stacks(&ab);
-	printf("RRA:\n");
-	rra(&ab);
-	print_stacks(&ab);
-	printf("RRB:\n");
-	rrb(&ab);
-	print_stacks(&ab);
-	printf("RRR:\n");
-	rrr(&ab);
-	print_stacks(&ab);
-	printf("PB:\n");
-	pb(&ab);
-	print_stacks(&ab);
-	printf("PA:\n");
 	pa(&ab);
+	pb(&ab);
+	ra(&ab);
+	rb(&ab);
+	rr(&ab);
+	rra(&ab);
+	rrb(&ab);
+	rrr(&ab);
+	i = 0;
+	while (i < 11)
+	{
+		check_counter(&ab, i, 2);
+		i++;
+	}
+	ft_stack_clear(&ab.a);
+	ft_stack_clear(&ab.b);
+}
+
+static void	test_empty_stacks(void)
+{
+	t_ab	ab;
+
+	ft_stack_init(&ab);
+	printf("\n--- EMPTY STACKS ---\n");
+	sa(&ab);
+	sb(&ab);
+	ss(&ab);
+	pa(&ab);
+	pb(&ab);
+	ra(&ab);
+	rb(&ab);
+	rr(&ab);
+	rra(&ab);
+	rrb(&ab);
+	rrr(&ab);
 	print_stacks(&ab);
 	ft_stack_clear(&ab.a);
 	ft_stack_clear(&ab.b);
+}
+
+static void	test_single_element(void)
+{
+	t_ab	ab;
+
+	ft_stack_init(&ab);
+	ft_stack_add_back(&ab.a, ft_stack_new(5));
+	ft_stack_add_back(&ab.b, ft_stack_new(9));
+	printf("\n--- SINGLE ELEMENT ---\n");
+	sa(&ab);
+	sb(&ab);
+	ss(&ab);
+	ra(&ab);
+	rb(&ab);
+	rr(&ab);
+	rra(&ab);
+	rrb(&ab);
+	rrr(&ab);
+	print_stacks(&ab);
+	ft_stack_clear(&ab.a);
+	ft_stack_clear(&ab.b);
+}
+
+int	main(void)
+{
+	printf("--- COUNTER TESTS ---\n");
+	test_counters();
+	test_empty_stacks();
+	test_single_element();
 	return (0);
 }
+
 
