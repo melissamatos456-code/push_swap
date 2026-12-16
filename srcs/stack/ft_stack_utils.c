@@ -1,5 +1,5 @@
 #include "push_swap.h"
-//descobre se o stack esta ordenado maior para o menor
+//descobre se o stack esta ordenado menor para maior
 int ft_stack_is_sorted(t_stack *stack)
 {
     while(stack && stack->next)

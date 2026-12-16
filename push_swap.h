@@ -42,7 +42,7 @@ int	            ft_validate_number(char *str);
 int             ft_validate_int(const char *str);
 long	        ft_parse_number(const char *str);
 //parse functions check
-int             ft_check_duplicates(t_stack *stack)
+int             ft_check_duplicates(t_stack *stack);
 //error
 void	        ft_error(void);
 void            ft_parse_clean(char **args, t_ab *ab);
