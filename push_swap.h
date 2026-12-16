@@ -58,6 +58,8 @@ void            rr(t_ab *ab);
 void            rra(t_ab *ab);
 void            rrb(t_ab *ab);
 void            rrr(t_ab *ab);
+//index
+void	        ft_stack_index(t_stack *stack);
 
 int             find_min(int* a, int size);
 int             ft_check_flags_bench(t_ab *a, int argc, char **argv);
