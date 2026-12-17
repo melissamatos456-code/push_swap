@@ -8,7 +8,39 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 
 INCLUDES	= -I. -I$(LIBFT_DIR)
 
-SRCS		= srcs/main.c
+SRCS		= $(STACK_SRCS) \
+			  $(OPS_SRCS) \
+			  $(PARSING_SRCS) \
+			  $(CORE_SRCS) \
+			  $(SMALL_SORT_SRCS)
+
+STACK_SRCS	= srcs/stack/ft_stack_new.c \
+			  srcs/stack/ft_stack_add_back.c \
+			  srcs/stack/ft_stack_add_front.c \
+			  srcs/stack/ft_stack_clear.c \
+			  srcs/stack/ft_stack_del.c \
+			  srcs/stack/ft_stack_init.c \
+			  srcs/stack/ft_stack_last.c \
+			  srcs/stack/ft_stack_size.c \
+			  srcs/stack/ft_stack_utils.c
+
+OPS_SRCS	= srcs/operations/ops_push.c \
+			  srcs/operations/ops_rev_rotate.c \
+			  srcs/operations/ops_rotate.c \
+			  srcs/operations/ops_swap.c
+
+PARSING_SRCS	= srcs/parsing/ft_error.c \
+				  srcs/parsing/ft_flags.c \
+				  srcs/parsing/ft_parce.c \
+				  srcs/parsing/parse_utils.c \
+				  srcs/parsing/perse_check.c
+
+SMALL_SORT_SRCS	= srcs/small_sort/sort_two.c \
+				  srcs/small_sort/sort_three.c \
+				  srcs/small_sort/sort_five.c
+
+CORE_SRCS	= srcs/disorder.c \
+			  srcs/index.c
 
 OBJS		= $(SRCS:.c=.o)
 
