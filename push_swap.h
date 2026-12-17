@@ -33,7 +33,8 @@ void            ft_stack_init(t_ab *ab);
 int             ft_stack_is_sorted(t_stack *stack);
 int             ft_stack_min(t_stack *stack);
 int             ft_stack_max(t_stack *stack);
-int             find_min(int* a, int size);
+int             find_min(t_stack *a);
+int             find_max(t_stack *a);
 int             ft_check_flags_bench(t_ab *a, int argc, char **argv);
 
 #endif
