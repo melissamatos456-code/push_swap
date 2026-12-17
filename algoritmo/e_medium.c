@@ -43,6 +43,7 @@ void e_medium(t_stack **a, t_stack **b)
 
     if (!a || !*a)
         return ;
+    assign_index(*a);
     chunk = to_chunk(*a);
     i = 0;
     while (*a)
