@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/18 12:34:37 by lmiloski          #+#    #+#             */
+/*   Updated: 2026/12/18 12:34:38 by lmiloski         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
@@ -51,6 +63,8 @@ int             ft_validate_int(const char *str);
 long	        ft_parse_number(const char *str);
 //parse functions check
 int             ft_check_duplicates(t_stack *stack);
+//flags
+int		ft_flags(t_ab *ab, int argc, char **argv);
 //error
 void	        ft_error(void);
 void            ft_parse_clean(char **args, t_ab *ab);
@@ -77,4 +91,11 @@ void	        ft_stack_index(t_stack *stack);
 double	        ft_stack_disorder(t_stack *stack);
 //dispatcher
 void			ft_dispatch(t_ab *ab);
+//bench
+long			ft_bench_total(t_ab *ab);
+char			*ft_bench_strategy(int strategy);
+void			ft_bench_disorder(double order);
+void			ft_bench_putlong(long number, int fd);
+void			ft_bench_display(t_ab *ab);
+
 #endif

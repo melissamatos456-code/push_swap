@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_stack_utils.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/18 12:34:20 by lmiloski          #+#    #+#             */
+/*   Updated: 2026/12/18 12:34:21 by lmiloski         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 //descobre se o stack esta ordenado menor para maior
 int ft_stack_is_sorted(t_stack *stack)

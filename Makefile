@@ -35,10 +35,10 @@ PARSING_SRCS	= srcs/parsing/ft_error.c \
 				  srcs/parsing/parse_utils.c \
 				  srcs/parsing/perse_check.c
 
-SMALL_SORT_SRCS	= srcs/small_sort/sort_two.c \
-				  srcs/small_sort/sort_three.c \
-				  srcs/small_sort/sort_four.c \
-				  srcs/small_sort/sort_five.c
+SMALL_SORT_SRCS	= srcs/small_sort/ft_sort_two.c \
+				  srcs/small_sort/ft_sort_three.c \
+				  srcs/small_sort/ft_sort_four.c \
+				  srcs/small_sort/ft_sort_five.c
 
 CORE_SRCS	= srcs/disorder.c \
 			  srcs/index.c
@@ -47,7 +47,7 @@ OBJS		= $(SRCS:.c=.o)
 
 all:$(NAME)
 
-$(NAME): $(OBJS)
+$(NAME): $(OBJS) 
 	@$(MAKE) -C $(LIBFT_DIR)
 	@$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
 

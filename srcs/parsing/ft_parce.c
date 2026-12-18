@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_parce.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/18 12:33:27 by lmiloski          #+#    #+#             */
+/*   Updated: 2026/12/18 12:33:28 by lmiloski         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
 int ft_parse(t_ab *ab, int argc, char **argv)
@@ -36,7 +48,7 @@ int ft_parse(t_ab *ab, int argc, char **argv)
     if (ft_check_duplicates(ab->a))
     {
         ft_parse_clean(args, ab);
-        return(-1)
+        return(-1);
     }
     ft_free_split(args);
     return(0);
