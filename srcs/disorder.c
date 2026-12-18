@@ -1,6 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   disorder.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/18 12:34:24 by lmiloski          #+#    #+#             */
+/*   Updated: 2026/12/18 18:00:49 by lmiloski         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
-static int	ft_stack_last_index(t_stack *stack)
+static int	ft_stack_max_index(t_stack *stack)
 {
 	t_stack *current;
     int max_index;
@@ -55,7 +67,7 @@ double	ft_stack_disorder(t_stack *stack)
 
     if(!stack)
         return(0.0);
-    max_index = ft_stack_last_index(stack);
+    max_index = ft_stack_max_index(stack);
     pairs = ft_total_pairs(max_index);
     if(!pairs)
         return(0.0);

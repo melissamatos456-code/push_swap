@@ -1,6 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   parse_utils.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/18 12:33:31 by lmiloski          #+#    #+#             */
+/*   Updated: 2026/12/18 14:45:12 by lmiloski         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
 
-char	*ft_join_args(int argc, char **argv)
+char	*ft_join_args(int argc, char **argv, int start)
 {
     char *result;
     char  *temp;
@@ -9,7 +21,7 @@ char	*ft_join_args(int argc, char **argv)
     result = ft_calloc(1, sizeof(char));
     if (!result)
         return(NULL);
-    i = 1;
+    i = start;
     while (i < argc)
     {
         temp = ft_strjoin(result, " ");
