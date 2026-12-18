@@ -12,7 +12,9 @@ SRCS		= $(STACK_SRCS) \
 			  $(OPS_SRCS) \
 			  $(PARSING_SRCS) \
 			  $(CORE_SRCS) \
-			  $(SMALL_SORT_SRCS)
+			  $(SMALL_SORT_SRCS) \
+			  $(DISPATCHER_SRCS) \
+				$(BENCH_SRCS)
 
 STACK_SRCS	= srcs/stack/ft_stack_new.c \
 			  srcs/stack/ft_stack_add_back.c \
@@ -29,11 +31,12 @@ OPS_SRCS	= srcs/operations/ops_push.c \
 			  srcs/operations/ops_rotate.c \
 			  srcs/operations/ops_swap.c
 
-PARSING_SRCS	= srcs/parsing/ft_error.c \
-				  srcs/parsing/ft_flags.c \
-				  srcs/parsing/ft_parce.c \
-				  srcs/parsing/parse_utils.c \
-				  srcs/parsing/perse_check.c
+PARSING_SRCS	=	srcs/parsing/ft_error.c \
+					srcs/parsing/ft_flags.c \
+					srcs/parsing/ft_parce.c \
+					srcs/parsing/parse_utils.c \
+					srcs/parsing/parse_check.c \
+					srcs/parsing/parse_build.c
 
 SMALL_SORT_SRCS	= srcs/small_sort/ft_sort_two.c \
 				  srcs/small_sort/ft_sort_three.c \
@@ -41,7 +44,13 @@ SMALL_SORT_SRCS	= srcs/small_sort/ft_sort_two.c \
 				  srcs/small_sort/ft_sort_five.c
 
 CORE_SRCS	= srcs/disorder.c \
-			  srcs/index.c
+			  srcs/index.c \
+			  srcs/main.c
+
+DISPATCHER_SRCS	= srcs/dispatcher/ft_dispatch.c
+
+BENCH_SRCS	=	srcs/benchmark/ft_bench.c \
+				srcs/benchmark/ft_bench_utils.c
 
 OBJS		= $(SRCS:.c=.o)
 

@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:32:33 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 12:32:34 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:47:01 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,9 @@
 static void ft_bench_operations(t_ab *ab)
 {
 	int i;
+	
+	if(!ab)
+		return;
 	char	*ops[11] = {
 	"sa", "sb", "ss", "pa", "pb",
 	"ra", "rb", "rr", "rra", "rrb", "rrr"

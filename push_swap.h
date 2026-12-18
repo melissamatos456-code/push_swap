@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:34:37 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 12:34:38 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:28:49 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,16 +55,17 @@ int             ft_stack_is_sorted(t_stack *stack);
 int             ft_stack_min(t_stack *stack);
 int             ft_stack_max(t_stack *stack);
 //parse functions utils
-int             ft_parse(t_ab *ab, int argc, char **argv);
+int             ft_parse(t_ab *ab, int argc, char **argv, int start);
 void            ft_free_split(char **args);
-char	        *ft_join_args(int argc, char **argv);
-int	            ft_validate_number(char *str);
+char 			*ft_join_args(int argc, char **argv, int start);
+int 			ft_validate_number(const char *str);
 int             ft_validate_int(const char *str);
 long	        ft_parse_number(const char *str);
+int				ft_parse_build(t_ab *ab, char **args);
 //parse functions check
 int             ft_check_duplicates(t_stack *stack);
 //flags
-int		ft_flags(t_ab *ab, int argc, char **argv);
+int				ft_flags(t_ab *ab, int argc, char **argv);
 //error
 void	        ft_error(void);
 void            ft_parse_clean(char **args, t_ab *ab);
