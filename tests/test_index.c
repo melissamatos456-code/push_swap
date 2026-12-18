@@ -23,3 +23,14 @@ int	main(void)
 	ft_stack_clear(&stack);
 	return (0);
 }
+
+//cc -Wall -Wextra -Werror -I.. -I../libft \
+test_index.c \
+../srcs/index.c \
+../srcs/stack/ft_stack_new.c \
+../srcs/stack/ft_stack_add_back.c \
+../srcs/stack/ft_stack_last.c \
+../srcs/stack/ft_stack_clear.c \
+../srcs/stack/ft_stack_del.c \
+../libft/libft.a \
+-o test_index

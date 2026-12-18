@@ -115,4 +115,18 @@ int	main(void)
 	return (0);
 }
 
+//cc -Wall -Wextra -Werror -I.. -I../libft \
+test_operations.c \
+../srcs/operations/ops_swap.c \
+../srcs/operations/ops_push.c \
+../srcs/operations/ops_rotate.c \
+../srcs/operations/ops_rev_rotate.c \
+../srcs/stack/ft_stack_init.c \
+../srcs/stack/ft_stack_new.c \
+../srcs/stack/ft_stack_add_back.c \
+../srcs/stack/ft_stack_last.c \
+../srcs/stack/ft_stack_clear.c \
+../srcs/stack/ft_stack_del.c \
+../libft/libft.a \
+-o test_operations
 
