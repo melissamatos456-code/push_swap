@@ -5,6 +5,14 @@
 #include "libft.h"
 #include <stdlib.h>
 #include <unistd.h>
+
+# define SIMPLE       1
+# define MEDIUM       2
+# define COMPLEX      3
+# define ADAPTIVE     4
+
+# define BENCH_OFF    0
+# define BENCH_ON     1
 //stack struct(o que é suposto ter em casa stack)
 typedef struct s_stack
 {
@@ -58,13 +66,15 @@ void            rr(t_ab *ab);
 void            rra(t_ab *ab);
 void            rrb(t_ab *ab);
 void            rrr(t_ab *ab);
+//Small sorts
+void	        ft_sort_two(t_ab *ab);
+void	        ft_sort_three(t_ab *ab);
+void    		ft_sort_four(t_ab *ab);
+void	        ft_sort_five(t_ab *ab);
 //index
 void	        ft_stack_index(t_stack *stack);
 //desordem
 double	        ft_stack_disorder(t_stack *stack);
-//Small sorts
-void	        ft_sort_two(t_ab *ab);
-void	        ft_sort_three(t_ab *ab);
-void	        ft_sort_five(t_ab *ab);
-
+//dispatcher
+void			ft_dispatch(t_ab *ab);
 #endif

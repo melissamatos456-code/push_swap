@@ -37,6 +37,7 @@ PARSING_SRCS	= srcs/parsing/ft_error.c \
 
 SMALL_SORT_SRCS	= srcs/small_sort/sort_two.c \
 				  srcs/small_sort/sort_three.c \
+				  srcs/small_sort/sort_four.c \
 				  srcs/small_sort/sort_five.c
 
 CORE_SRCS	= srcs/disorder.c \
