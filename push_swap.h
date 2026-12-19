@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:34:37 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 17:28:49 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/19 14:46:18 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 #include "libft.h"
 #include <stdlib.h>
 #include <unistd.h>
+#include <stdbool.h>
 
 # define SIMPLE       1
 # define MEDIUM       2
@@ -70,16 +71,16 @@ int				ft_flags(t_ab *ab, int argc, char **argv);
 void	        ft_error(void);
 void            ft_parse_clean(char **args, t_ab *ab);
 //função de operação
-void            sa(t_ab *ab);
-void            sb(t_ab *ab);
+void            sa(t_ab *ab, bool send);
+void            sb(t_ab *ab, bool send);
 void            ss(t_ab *ab);
 void            pa(t_ab *ab);
 void            pb(t_ab *ab);
-void            ra(t_ab *ab);
-void            rb(t_ab *ab);
+void            ra(t_ab *ab, bool send);
+void            rb(t_ab *ab, bool send);
 void            rr(t_ab *ab);
-void            rra(t_ab *ab);
-void            rrb(t_ab *ab);
+void            rra(t_ab *ab, bool send);
+void            rrb(t_ab *ab, bool send);
 void            rrr(t_ab *ab);
 //Small sorts
 void	        ft_sort_two(t_ab *ab);

@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:33:41 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 12:33:42 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/19 15:00:37 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ static void	ft_min_to_top(t_ab *ab)
 	{
 		while (min_position > 0)
         {
-			ra(ab);
+			ra(ab, true);
             min_position--;
         }
 	}
@@ -59,7 +59,7 @@ static void	ft_min_to_top(t_ab *ab)
 	{
 		while (min_position < size)
         {
-			rra(ab);
+			rra(ab, true);
             min_position++;
         }
 	}
