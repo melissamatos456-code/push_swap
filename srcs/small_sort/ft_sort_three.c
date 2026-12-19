@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:33:46 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 12:33:47 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/19 15:01:36 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,19 +31,19 @@ void	ft_sort_three(t_ab *ab)
     if (first < second && second < third)
 		return ;
     if (first > second && second < third && first < third)
-		sa(ab);
+		sa(ab, true);
 	else if (first < second && second > third && first < third)
 	{
-		rra(ab);
-		sa(ab);
+		rra(ab, true);
+		sa(ab, true);
 	}
 	else if (first < second && second > third && first > third)
-		rra(ab);
+		rra(ab, true);
 	else if (first > second && second < third && first > third)
-		ra(ab);
+		ra(ab, true);
 	else
 	{
-		sa(ab);
-		rra(ab);
+		sa(ab, true);
+		rra(ab, true);
 	}
 }

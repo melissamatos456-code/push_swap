@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:33:49 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 12:33:50 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/19 15:01:44 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,5 +17,5 @@ void	ft_sort_two(t_ab *ab)
     if(!ab)
         return ;
     if (!ft_stack_is_sorted(ab->a))
-        sa(ab);
+        sa(ab, true);
 }

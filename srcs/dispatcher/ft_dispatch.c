@@ -6,7 +6,7 @@
 /*   By: lmiloski <lmiloski@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 12:32:41 by lmiloski          #+#    #+#             */
-/*   Updated: 2026/12/18 17:51:21 by lmiloski         ###   ########.fr       */
+/*   Updated: 2026/12/19 15:10:02 by lmiloski         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ static void	ft_dispatch_large(t_ab *ab)
 	}
 	else if (ab->strategy == MEDIUM)
 	{
-		// chamar algoritmo medium
+		//chamar 
 	}
 	else if (ab->strategy == COMPLEX)
 	{
@@ -50,6 +50,8 @@ void	ft_dispatch(t_ab *ab)
 
 	if(!ab)
 		return ;
+	if (ft_stack_is_sorted(ab->a))
+    	return ;
 	size = ft_stack_size(ab->a);
 	if(size <= 1)
 		return ;
