@@ -28,7 +28,7 @@ static void	ft_dispatch_large(t_ab *ab)
 {
 	if (ab->strategy == SIMPLE)
 	{
-		// chamar algoritmo simple
+		ft_is_simple(ab);
 	}
 	else if (ab->strategy == MEDIUM)
 	{
