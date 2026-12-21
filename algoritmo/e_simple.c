@@ -21,7 +21,7 @@ void    ft_is_simple(t_ab *ab)
         }
         pb(ab);
     }
-    ft_sort_three(ab);
+    ft_sort_three(ab->a);
     while (ab->b->content)
         pa(ab);
 }
