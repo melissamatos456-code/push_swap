@@ -1,33 +1,29 @@
 #include "push_swap.h"
 
-void    e_simple(t_stack **a, t_stack **b)
+void    ft_is_simple(t_ab *ab)
 {
-    int min_index;
+    int max_index;
     int size;
-    if (!a || !*a || !(*a)->next)
+
+    if ((!ab->a->content) || (ft_stack_size(ab->a) >= 2 && ft_stack_size(ab->a) <= 5))
         return ;
-    if (ft_stack_size(*a) == 2)
-	{
-        sort_two(a);
-        return ;
-    }
-    while (ft_stack_size(*a) > 3)
+    while (ft_stack_size(ab->a) > 3)
     {
-        size = ft_stack_size(*a);
-        min_index = find_min(*a);
-        if (min_index <= size / 2)
+        size = ft_stack_size(ab->a);
+        max_index = ft_stack_max_index(ab->a);
+        if (max_index <= size / 2)
         {
-            while (min_index-- > 0)
-                ra(a);
+            while (max_index > 0)
+                ra(ab, true);
         }
         else
         {
-            while (min_index++ < size)
-                rra(a);
+            while (max_index < size)
+                rra(ab, true);
         }
-        pb(a, b);
+        pb(ab);
     }
-    ft_sort_three(a);
-    while (*b)
-        pa(a, b);
+    ft_sort_three(ab);
+    while (ab->b->content)
+        pa(ab);
 }

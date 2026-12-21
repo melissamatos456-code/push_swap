@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-static int	ft_stack_max_index(t_stack *stack)
+int	ft_stack_max_index(t_stack *stack)
 {
 	t_stack *current;
     int max_index;
