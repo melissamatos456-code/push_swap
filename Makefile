@@ -55,7 +55,6 @@ BENCH_SRCS	=	srcs/benchmark/ft_bench.c \
 OBJS		= $(SRCS:.c=.o)
 
 all:$(NAME)
-
 $(NAME): $(OBJS) 
 	@$(MAKE) -C $(LIBFT_DIR)
 	@$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
